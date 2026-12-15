@@ -1,0 +1,1 @@
+{"id": "./", "name": "青屿账本", "short_name": "青屿账本", "start_url": "./", "scope": "./", "lang": "zh-CN", "display": "standalone", "background_color": "#F2F2F7", "theme_color": "#F2F2F7", "icons": [{"src": "./icon-192.png", "type": "image/png", "sizes": "192x192"}, {"src": "./icon-512.png", "type": "image/png", "sizes": "512x512"}]}
